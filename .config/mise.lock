@@ -66,27 +66,27 @@ url = "https://github.com/google/yamlfmt/releases/download/v0.21.0/yamlfmt_0.21.
 url_api = "https://api.github.com/repos/google/yamlfmt/releases/assets/336650209"
 
 [[tools."aqua:jdx/hk"]]
-version = "2.9.0"
+version = "2.16.0"
 backend = "aqua:jdx/hk"
-specifiers = ["2.9.0"]
+specifiers = ["2.16.0"]
 
 [tools."aqua:jdx/hk"."platforms.linux-arm64"]
-checksum = "sha256:1ed0259505fab94bc4f90b42f36e38b61b316c20f2f6f7589d0b090cc42068d3"
-checksum_source = "mise-versions"
-url = "https://github.com/jdx/hk/releases/download/v2.9.0/hk-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/jdx/hk/releases/assets/679482745"
+checksum = "sha256:9085cf9a8eaaf9b29044490c61f496042fda8d154520c738e169d98b1f04bdd1"
+url = "https://github.com/jdx/hk/releases/download/v2.16.0/hk-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/jdx/hk/releases/assets/847903699"
+provenance = "github-attestations"
 
 [tools."aqua:jdx/hk"."platforms.linux-x64"]
-checksum = "sha256:db1021a8920b71c161e26bef246c5b00a3ea6aa480b6cb837ee098ffeb8c41a1"
-checksum_source = "mise-versions"
-url = "https://github.com/jdx/hk/releases/download/v2.9.0/hk-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/jdx/hk/releases/assets/679482780"
+checksum = "sha256:d6c0cc24138dadf16ac63f815316db3a7d596868f49b6ac11cde2f7c9add1a33"
+url = "https://github.com/jdx/hk/releases/download/v2.16.0/hk-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/jdx/hk/releases/assets/847903743"
+provenance = "github-attestations"
 
 [tools."aqua:jdx/hk"."platforms.macos-arm64"]
-checksum = "sha256:c7c4d85fd44e88d54b2bf8f9fc38165e278983f54210c095a3e3e8c593e4b720"
-checksum_source = "mise-versions"
-url = "https://github.com/jdx/hk/releases/download/v2.9.0/hk-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/jdx/hk/releases/assets/679482743"
+checksum = "sha256:490bf2fe9746f50843066825d7b3e0d0cd66b7d9f84d3bcba74fb3d66e271aaf"
+url = "https://github.com/jdx/hk/releases/download/v2.16.0/hk-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/jdx/hk/releases/assets/847903706"
+provenance = "github-attestations"
 
 [[tools."aqua:jdx/pitchfork"]]
 version = "2.29.0"
